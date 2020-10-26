@@ -3,10 +3,10 @@
 ### Project Description
 
 ### Group Members
- * Yaren İpek 
- * Pelinsu Serimer 
- * Ege Varolgüneş
- * Enzel Ege Sarı
+ * Yaren İpek @yarenipek 
+ * Pelinsu Serimer @pserimer
+ * Ege Varolgüneş @evarolgunes
+ * Enzel Ege Sarı @selenzel
 
 
 
