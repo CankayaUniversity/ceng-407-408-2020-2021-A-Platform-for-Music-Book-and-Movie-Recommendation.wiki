@@ -5,13 +5,13 @@ The aim of our project is to combine recommendation platforms for music, movies 
 
 [Check our Webpage!](https://quirecinfo.wordpress.com)
 ## Group Members
-  Yaren İpek 
+  Yaren İpek
  
   Pelinsu Serimer 
 
   Ege Varolgüneş 
 
-  Enzel Ege Sarı 
+  [Enzel Ege Sarı](@selenzel)
 
 ## Contents
 
