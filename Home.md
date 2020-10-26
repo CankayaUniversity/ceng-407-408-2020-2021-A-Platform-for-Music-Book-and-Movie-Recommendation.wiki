@@ -28,8 +28,7 @@ The aim of our project is to combine recommendation platforms for music, movies 
 ## Project Work Plan
 
 
-![](![E6DA6CCF-E653-4668-A751-326E0CB050F6 2](https://user-images.githubusercontent.com/63639460/97171044-cf4a7600-179d-11eb-840e-ad63b106199c.JPEG))
-
+![](![3C4747F4-1E11-4D27-AEB6-40D8907F3591](https://user-images.githubusercontent.com/63639460/97176521-1d637780-17a6-11eb-8c29-ea233437cf51.JPEG))
 
 
 
