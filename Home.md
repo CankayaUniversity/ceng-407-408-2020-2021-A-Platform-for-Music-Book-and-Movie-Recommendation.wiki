@@ -11,7 +11,7 @@ The aim of our project is to combine recommendation platforms for music, movies 
 
   Ege Varolgüneş 
 
-  [Enzel Ege Sarı](@selenzel)
+  Enzel Ege Sarı
 
 ## Contents
 
