@@ -19,9 +19,9 @@ The aim of our project is to combine recommendation platforms for music, movies 
 
 [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/wiki/Literature-Review)
 
-[Software Requirements Specifications](#software-requirements-specifications)
+[Software Requirements Specifications](#Software-Requirements-Specifications)
 
-[Software Design Description](#software-design-description)
+[Software Design Description](#Software-Design-Description)
 
 ***
 
