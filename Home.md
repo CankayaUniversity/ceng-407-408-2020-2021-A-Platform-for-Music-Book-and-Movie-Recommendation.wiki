@@ -1,10 +1,10 @@
 #  Welcome to Quirec: A Platform for Music Book and Movie Recommendation
 
-### Project Description
+## Project Description
 The aim of our project is to combine recommendation platforms for music, movies and books into one single platform to increase the user experience and minimize the time consumed to find musics movies or books and use that extra time to enjoy with their new music, movie or books.
 
 [Check our Webpage!](https://quirecinfo.wordpress.com)
-### Group Members
+## Group Members
   Yaren İpek 
  
   Pelinsu Serimer 
@@ -13,7 +13,22 @@ The aim of our project is to combine recommendation platforms for music, movies 
 
   Enzel Ege Sarı 
 
+## Contents
+
+[Project Work Plan](#project-work-plan)
+
+[Literature Review](#literature-review)
+
+[Software Requirements Specifications](#software-requirements-specifications)
+
+[Software Design Description](#software-design-description)
+
 ***
+
+## Project Work Plan
+
+
+
 
 
 
