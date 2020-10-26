@@ -17,7 +17,7 @@ The aim of our project is to combine recommendation platforms for music, movies 
 
 [Project Work Plan](#project-work-plan)
 
-[Literature Review](#literature-review)
+[Literature Review](@literature-review)
 
 [Software Requirements Specifications](#software-requirements-specifications)
 
