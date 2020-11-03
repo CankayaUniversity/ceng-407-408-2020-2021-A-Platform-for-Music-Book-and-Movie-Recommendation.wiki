@@ -1,12 +1,32 @@
+[ABSTRACT](#abstract)
+
+[1- INTRODUCTION](#1--introduction)
+
+[2- MAIN FINDINGS](#2--main-findings)
+
+> [2-1 Recommender Systems](#2-1-recommender-systems)
+
+> [2-2 Web Development](#2-2-web-development)
+
+> [2-3 Mobile Development](#2-3-mobile-development)
+
+> [2-4 Deep Learning](#2-4-deep-learning) 
+
+[3- DECISION](#3--decision)
+
+[4- CONCLUSION](#4--conclusion)
+
+[REFERENCES](#references)
+
 # ABSTRACT
 Several modern recommender systems are developed to help users to devote more time to themselves by proposing relevant suggestions in the requested context. This project is designed with the aim of improving present recommender systems, by bringing multiple recommender systems which focus on different areas together in one platform. Conducting a literature review provides an opportunity to learn how to design an innovative system and understand the challenges along the way. This literature review aims to find the best methodologies to create a well-functioning recommendation platform for music, books and movies. Hence, the previous works regarding this field are reviewed. The findings of this literature review, the decisions made upon this research and the challenges might be faced further in the development stages are acknowledged and presented in this report.
 
 KEY WORDS: Recommender System, Software Development, Deep Learning.
-# 1. INTRODUCTION
+# 1- INTRODUCTION
 The popularization of different types of web services leads the recommender system concept to become popular and varied. The concept of recommender system aims to suggest relevant items to users. Various item examples can be given depending on industries. (Rocca, 2019) The scope of this project is to develop a platform which involves multiple recommender systems with various suggestion items. The platform will focus on recommendations of the following items: movies to watch, books to read, music to listen to. Diverseness of the items will not only offer variety to the options proposed to the users, but also reduce the item searching  period required by the users to find the right option.  The platform developed will be more flexible for the users decision changes. In addition to these advantages, it is expected that the platform will be more appealing to users having different requests in context.  Within the scope of this work, in the Main Findings (Chapter 2) section, firstly we review the recommender system concept (2.1). And, since we plan to develop the platform both as a web and a mobile platform, development methodologies will be examined focusing on web development (2.2) and mobile development (2.3) concepts consecutively. Then, neural networks (2.4) concept will be discussed. In the last section of the paper, references are specified.
-# 2. MAIN FINDINGS
-## 2.1 Recommender Systems 
-The recommender systems are more valuable and important attributes to our daily lives. The rise of services such as Netflix, Spotify, Soundwave or even shopping pages like Amazon or Trendyol made the customized recommendations more and more popular. Recommender systems help the companies and customers tremendously. Recommender systems are basically algorithms that makes suggestions to the users according to their preferences. (Rocca, 2019)
+# 2- MAIN FINDINGS
+## 2-1 Recommender Systems 
+The recommender systems are more valuable and important attributes to our daily lives. The rise of services such as Netflix, Spotify, Soundwave or even shopping pages like Amazon or Trendyol made the customized recommendations more and more popular. Recommender systems help the companies and customers tremendously. Recommender systems are basically algorithms that makes suggestions to the users according to their preferences.(Rocca, 2019)
 
 The recommender systems use special algorithms to figure out what the customer likes and provides relevant suggestions. Few real-life examples for such systems are Soundwave, GoodReads and MovieLens. Soundwave makes suggestions based on the location of the user and gives the music trends that the user is currently at. (O'Hear, 2013) GoodReads gives out recommendations according to genres of books  the user enjoyed previously. (Strickland, 2009) MovieLens gives the user lots of movie options to rate and from the users ratings it understands the users behavior and recommends the user other movies they will enjoy to watch. 
 
@@ -17,7 +37,7 @@ Collaborative Filtering (CF) based methods uses the ratings given by the users a
 Content Based Filtering method uses the previous behaviors of the user such as purchases or consumptions and makes recommendations based on those historical data. Content based filtering methods match up the attributes of a user behavior, in other word users interests, with the attributes of the items and the system makes the recommendations regarding these comparisons. (Lops, de Gemmis, & Semeraro, 2010) 
 Hybrid methods usually combine the content-based methods with collaboration-based methods to come up with a recommendation for the user. This method gives much more accurate recommendations and is currently used by most of the industries. There are two approaches one way is to create two different recommender system and combine the suggestions or combine the methods into one single recommender system. (Rocca, 2019)
 
-## 2.2 Web Development  
+## 2-2 Web Development  
 
 Web development is the work of developing and maintenance websites for the Internet or an intranet. Since developing a website for this project is one of the main goals, research conducted for some necessary terms and concepts regarding web development. This section of the literature review has the related research that helped us to choose the related architecture and protocol.
 
@@ -30,7 +50,7 @@ REST (Representational State Transfer) is an architectural style which provides 
 
 SOAP is a protocol for the exchange of information in a distributed environment. (IBM, 2020) SOAP is an XML based messaging protocol. It only supports XML format and these messages are human-readable. For this reason, it is in need of more bandwidth and compute power. SOAP can ride on different transfer protocols such as HTTP, SMTP, UDP, etc. 
 
-## 2.3 Mobile Development
+## 2-3 Mobile Development
 
 Mobile development is the process of creating software applications that run on a mobile device. (Amazon) This section of the literature review focuses on mobile development strategies. These strategies are native development, hybrid development, cross-platform development and progressive web applications approach.
 
@@ -42,7 +62,7 @@ Cross-platform development aims to develop software applications for use on diff
 
 There is another option called “progressive web applications”. This approach consists of browser-based HTML, CSS, and JavaScript codes and accessed over the Internet. (Summerfield, -)Since development of a web application is one of the goals of the project, development of a progressive web application would be redundant. Hence, this approach will not be reviewed any further. 
 
-## 2.4 Deep Learning 
+## 2-4 Deep Learning 
 
 While implementing a recommender system, usage of deep learning algorithms are more common to use simply because deep learning can efficiently learn the underlying behaviors of the input data and give related outputs. Deep learning has a high level of flexibility and is really powerful for sequentially modeling tasks or decisions. Also, Deep learning is really good option to model the interactions of the non-linear data which a person's behaviors can be explained by non-linear equations most of the time. (Le, 2019)
 Through in-depth research on the techniques of deep learning that can be used in this project 5 suitable techniques found. Multi-Layer Perceptron based recommendation, autoencoder based recommendation, Convolutional Neural Networks Based Recommendation, Recurrent Neural Networks Based Recommendation and Restricted Boltzmann Machines Based Recommendation are techniques that are going to be discussed in this section. 
@@ -57,7 +77,7 @@ Recurrent Neural Networks (RNN) based recommendation method is suitable for sequ
 
 Restricted Boltzmann Machines (RBM) based recommendation method is a two layered neural network model. It has one visible and one hidden layer. It can easily be loaded to a deep network. The visible layer of the RBM consists of binary values, therefore the ratings shown in a vector to fulfill this restriction. In a recommendation system each user has a unique RBM with a shared parameter. This means that each user will tell what they want and rate those needs and the RBM will gather the behavior information.  (Ali, 2019)
 
-# 3. DECISION
+# 3- DECISION
 
 Deciding upon the methodologies that will be used in the development phase of the project has a great value. The correct decision of  the methodologies will lead to a correctly working recommendation platform, hence a correctly completed project.
 
@@ -69,7 +89,7 @@ To decide which mobile development approach to be used, options that are mention
 
 Decision of the deep learning technique to be used is more crucial than the decisions of the other components of the project. Hence, the decision for the deep learning method needed more thinking and trial and error to make sure of the performance. Even though the decision upon the technique for deep learning is to be decided, some of the techniques are eliminated down to two possible techniques. Further in the development phase the decision for the algorithm will be made between CNN and RBM methods.
 
-# 4. CONCLUSION
+# 4- CONCLUSION
 
 Since the recommender systems are in demand and gained importance through the industries, recommender system's performance become also important. Currently the users can get recommendations for books, movies and music from different platforms which makes it hard for users to get fast and reliable suggestions. By combining these three components of recommendations the time spent to achieve recommendations will be deducted significantly and by getting the recommendation from the same type of algorithm will make better predictions for the users even more than getting those recommendations from three different platforms and three different algorithms. It has been decided that the implementation of the project will be a web application and a mobile application. For web development there were 2 main possibilities of web services rest apis and SOAs. rest apis come up to be a better solution with both the amount of resources and also the functionality. Since there is development of a web application as one of the goals of the project, developing an addition of mobile application would improve the outcomes of the project further. For mobile development the decision is made on using the native development approach since this approach gives higher performance. The decision for deep learning algorithms has not been made due to the fact that there is more than one good option for developing a recommender system. The performance of both of the options can only be decided upon the development phase but all the possibilities are limited to two options being CNN method and RBM method. 
 
