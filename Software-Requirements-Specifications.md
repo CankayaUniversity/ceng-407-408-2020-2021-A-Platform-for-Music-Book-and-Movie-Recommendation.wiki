@@ -41,7 +41,7 @@
 
 [3-2-3-	Registration Page](#3-2-3-registration-page)	
 
-[3-2-4-  Forgot Password Page](#3-2-4-forgot-password-page)	
+[3-2-4-  Forgot Password Page](#3-2-4--forgot-password-page)	
 
 [3-2-4-	Change Password Page](#3-2-4-change-password-page)	
 
