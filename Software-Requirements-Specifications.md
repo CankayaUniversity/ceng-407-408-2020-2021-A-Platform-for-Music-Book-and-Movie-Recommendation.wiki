@@ -43,29 +43,29 @@
 
 [3-2-4-  Forgot Password Page](#3-2-4--forgot-password-page)	
 
-[3-2-4-	Change Password Page](#3-2-4-change-password-page)	
+[3-2-5-	Change Password Page](#3-2-5-change-password-page)	
 
-[3-2-5-	Questionnaire Page](#3-2-5-questionnaire-page)	
+[3-2-6-	Questionnaire Page](#3-2-6-questionnaire-page)	
 
-[3-2-6-	Profile Page](#3-2-6-profile-page)
+[3-2-7-	Profile Page](#3-2-7-profile-page)
 
-[3-2-7-	Recommendations Page](#3-2-7-recommendations-page)
+[3-2-8-	Recommendations Page](#3-2-8-recommendations-page)
 
-[3-2-8-	Browser Page](#3-2-8--browser-page)	
+[3-2-9-	Browser Page](#3-2-9--browser-page)	
 
-3-3-	Performance Requirement	
+[3-3-	Performance Requirement](#3-3-performance-requirement)	
 
-3-4-	Software System Attributes	
+[3-4-	Software System Attributes](#3-4-software-system-attributes)	
 
-3-4-1-	Usability	
+[3-4-1-	Usability](#3-4-1-usability)	
 
-3-4-2-	Adaptability
+[3-4-2-	Adaptability](#3-4-2-adaptability)
 
-3-4-3-	Maintainability	
+[3-4-3-	Maintainability](#3-4-3-maintainability)	
 
-3-4-4-	Portability	
+[3-4-4-	Portability](#3-4-4-portaility)	
 
-3-4-5-	Performance	
+[3-4-5-	Performance](#3-4-5-performance)	
 
 [3-5-	Safety Requirement](#3-5-safety-equirement)	
 
@@ -149,20 +149,20 @@ In this page, the user can register by filling the required information which ar
 ### 3-2-4-      Forgot Password Page
 The  forgot password page, which is accessed over clicking the link displayed on the login page, allows the user to change his/her password. The user will be directed to this page using the link sent by the system to the user’s mail address.
 
-### 3-2-4-	Change Password Page
+### 3-2-5-	Change Password Page
 In this page, there are two text areas that the user needs to fill.  The first area is for the user to type the new password he/she sets. The second area is for the user to re-enter the new password specified by the user for confirmation. After changing the password, the user can activate his/her account with the new password.  
 
-### 3-2-5-	Questionnaire Page
+### 3-2-6-	Questionnaire Page
 This page is where  the user’s preferences are gotten. First, the user must select AT LEAST one of the songs, movie or book genres. Then the user will choose which style of the selected genre they want to get recommendations for. After, the system will direct to the recommendations page to show the list of recommendations.  
 
 
-### 3-2-6-	Profile Page
+### 3-2-7-	Profile Page
 The profile page shows the user profile in the application and the user can make changes in his/her profile in this page. Also, the user can change his/her account password with the pop up in the page.  After the user makes the changes with the “save” button, the user can save his/her profile and return back to the main page. 
 
-### 3-2-7-	Recommendations Page
+### 3-2-8-	Recommendations Page
 Recommendations based on the preferences made by the user on the questionnaire page are shown to the user on this page. From this page, the user can view the music, books and/or movies recommended by the application. If the user asks for a new list of recommendations, he/she can go to the questionnaire page with the “change my recommendation” option, answer the questions again, and get the type and genres of recommendations  he/she want. 
 
-### 3-2-8-	 Browser Page
+### 3-2-9-	 Browser Page
 This page helps users to see all movies, books, and music in the database of the application that he/she prefers. The user needs to select the type of the movie, book, or music that he/she wants to see and after the page shows all types of the selection that the user makes. 
 
 ## 3-3-	Performance Requirement
