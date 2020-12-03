@@ -131,7 +131,7 @@ For the first stage, the database is designed enough to keep records of 5000 use
 
 **Client Side**
 The web application developed will be accessible over any browsers that run on any OS, supporting at least HTML version 5 and having Java enabled.
-The mobile application developed will be accessible over any browsers that run on Android OS, supporting at least HTML version 5 and having Java enabled. It also will be accessible on the application store supporting Android version 8.
+The mobile application developed will be accessible over any browsers that run on Android OS, supporting at least HTML version 5 and having Java enabled. It also will be accessible on the application store supporting Android version 8 and higher.
 ### 3-1-4- Communication Interfaces
 The default communication protocol for data transmission between server and the client is Transmission Control Protocol/ Internet Protocol (TCP/IP). At the upper-level HyperText Transfer Protocol (HTTP, default port=80) will be used for communication between the web server and client.
 
@@ -183,7 +183,7 @@ Since the system consists of one user type, there is no challenge with the adapt
 Having regard to the received feedback, new features and improvements can be implemented to the project. 
 
 ### 3-4-4-	Portability
-The web application of the project will run properly on all web browsers. The mobile application of the project will run on all Android versions.
+The web application of the project will run properly on all web browsers. The mobile application of the project will run on Android versions 8 and higher.
 
 ### 3-4-5-	Performance
 The recommendation system should not be working unless the user filled out the questionnaire to get recommendations. 
