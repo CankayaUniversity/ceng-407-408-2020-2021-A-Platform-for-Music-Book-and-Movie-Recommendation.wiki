@@ -98,7 +98,10 @@ QuiRec is a recommendation platform which will be developed both as a web applic
 Software Development Life Cycle (SDLC) is a process for analyzing and planning, designing, developing, testing and deploying a system. There are multiple SDLC models. (Balaji & Murugaiyan, 2012) Waterfall software development model is one of the most-used SDLC models in the software development industry.  It is the linear development model because it consists of sequential phases. In this approach, the entire process of software development is considered as a single project. (Aparna, 2020) Besides, the waterfall development model has faster project deliverance. Figure 1 shows the implementation of waterfall development model.
 
 
+![Resim1bitirme](https://user-images.githubusercontent.com/63639460/101063514-eef66a80-35a3-11eb-8f40-88ef925fcd2b.png)
 
+
+                Figure 1: Waterfall Development Model (Aparna,2020)
 
 
 
