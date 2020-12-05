@@ -23,7 +23,7 @@
 
 [3- REQUIREMENTS SPECIFICATION](#3--requirements-specification)
 
-[3-1- External Interface Requirements](#3-1--external-interface-requirements)	
+[3-1- Interface Requirements](#3-1--interface-requirements)	
 
 [3-1-1- User Interfaces](#3-1-1--user-interfaces)
 
@@ -118,7 +118,7 @@ The waterfall development model has been chosen as the development methodology o
 * Users must know how to use a web browser and/or mobile applications.
 
 # 3- REQUIREMENTS SPECIFICATION
-## 3-1- External Interface Requirements
+## 3-1- Interface Requirements
 ### 3-1-1- User Interfaces
 The user can get recommendations for any kind of music, books and movies, using the recommendations page in the application. The user must have an account to use the application. If not, users can easily register from the registration page. If a user needs to change something from their profile he/she can change easily. The user can logout from his/her account after his/her job is finished.
 ### 3-1-2- Hardware Interfaces
