@@ -1,75 +1,5 @@
 
-# TABLE OF CONTENTS	
 
-[1- INTRODUCTION](#1--introduction)
-
-[1-1-	Purpose](#1-1-purpose)
-
-[1-2-	Scope of Project](#1-2-scope-of-project)
-	
-[1-3-	References](#1-3-references)
-
-[1-4-	Overview of the Document](#1-4-overview-of-the-document)
-
-[2- OVERALL DESCRIPTION](#2--overall-description)
-
-[2-1- Product Perspective](#2-1--product-perspective)
-
-[2-1-1- Development Methodology](#2-1-1--development-methodology)
-
-[2-2- User Characteristic](#2-2--user-characteristic)
-
-[2-2-1- Users](#2-2-1--users)
-
-[3- REQUIREMENTS SPECIFICATION](#3--requirements-specification)
-
-[3-1- Interface Requirements](#3-1--interface-requirements)	
-
-[3-1-1- User Interfaces](#3-1-1--user-interfaces)
-
-[3-1-2- Hardware Interfaces](#3-1-2--hardware-interfaces)
-	
-[3-1-3- Software Interfaces](#3-1-3--software-interfaces)
-
-[3-1-4- Communication Interfaces](#3-1-4--communication-interfaces)
-
-[3-2- Functional Requirements](#3-2--functional-requirements)
-
-[3-2-1-	Main Page](#3-2-1-main-page)
-
-[3-2-2-	Login Page](#3-2-2-login-page)	
-
-[3-2-3-	Registration Page](#3-2-3-registration-page)	
-
-[3-2-4-  Forgot Password Page](#3-2-4--forgot-password-page)	
-
-[3-2-5-	Change Password Page](#3-2-5-change-password-page)	
-
-[3-2-6-	Questionnaire Page](#3-2-6-questionnaire-page)	
-
-[3-2-7-	Profile Page](#3-2-7-profile-page)
-
-[3-2-8-	Recommendations Page](#3-2-8-recommendations-page)
-
-[3-2-9-	Browser Page](#3-2-9--browser-page)	
-
-[3-3-	Performance Requirement](#3-3-performance-requirement)	
-
-[3-4-	Software System Attributes](#3-4-software-system-attributes)	
-
-[3-4-1-	Usability](#3-4-1-usability)	
-
-[3-4-2-	Adaptability](#3-4-2-adaptability)
-
-[3-4-3-	Maintainability](#3-4-3-maintainability)	
-
-[3-4-4-	Portability](#3-4-4-portaility)	
-
-[3-4-5-	Performance](#3-4-5-performance)	
-
-[3-5-	Safety Requirement](#3-5-safety-equirement)	
-
-[REFERENCES](#references)	
 
 
 # 1- INTRODUCTION
@@ -116,11 +46,18 @@ The waterfall development model has been chosen as the development methodology o
 * Users must have a smart device which has an Android OS having version over 8 to use the QuiRec platform as a mobile application.
 * Users must have access to the internet and must have any other devices required to use applications.
 * Users must know how to use a web browser and/or mobile applications.
+### 2-2-2- Admin
+The admin must have a browser on a personal computer (PC) or another smart device which has a browser to use the QuiRec platform as a web application.
+The admin must have a smart device which has an Android OS having version over 8 to use the QuiRec platform as a mobile application.
+The admin must have access to the internet and must have any other devices required to use applications.
+The admin must know how to use a web browser and/or mobile applications.
+
 
 # 3- REQUIREMENTS SPECIFICATION
 ## 3-1- Interface Requirements
 ### 3-1-1- User Interfaces
 The user can get recommendations for any kind of music, books and movies, using the recommendations page in the application. The user must have an account to use the application. If not, users can easily register from the registration page. If a user needs to change something from their profile he/she can change easily. The user can logout from his/her account after his/her job is finished.
+The admin will be responsible for observing the recommendation performances and maintaining the quality of the platform by operating necessary updates on the system. For these operations, the admin will have an administration page. The admin will be registered to the system by the system developer. 
 ### 3-1-2- Hardware Interfaces
 **Server Side**
 For the first stage, the server will have a large hard disk enough to hold 5000 user data and up to 10000 music, book and movie information gathered online. It can be increased later if necessary.
@@ -150,23 +87,31 @@ The user on the login page is directed to the recommendations page by activating
 In this page, the user can register by filling the required information which are email address, username, and password. After filling in the required information, the user can continue and register to the application.
 
 ### 3-2-4-      Forgot Password Page
-The  forgot password page, which is accessed over clicking the link displayed on the login page, allows the user to change his/her password. The user will be directed to this page using the link sent by the system to the user’s mail address.
+The forgot password page, which is accessed over clicking the link displayed when the user clicked to the “forgot password” button on the login page, allows the user to change his/her password. The user will be directed to this page using the link sent by the system to the user’s mail address.
+
 
 ### 3-2-5-	Change Password Page
-In this page, there are two text areas that the user needs to fill.  The first area is for the user to type the new password he/she sets. The second area is for the user to re-enter the new password specified by the user for confirmation. After changing the password, the user can activate his/her account with the new password.  
+In this page, there are three text areas that the user needs to fill. The first area is for the user to type old password s/he has. The second area is for the user to type the new password he/she sets. The third area is for the user to re-enter the new password specified by the user for confirmation. After changing the password, the user can activate his/her account with the new password.  
 
 ### 3-2-6-	Questionnaire Page
 This page is where  the user’s preferences are gotten. First, the user must select AT LEAST one of the songs, movie or book genres. Then the user will choose which style of the selected genre they want to get recommendations for. After, the system will direct to the recommendations page to show the list of recommendations.  
 
 
 ### 3-2-7-	Profile Page
-The profile page shows the user profile in the application and the user can make changes in his/her profile in this page. Also, the user can change his/her account password with the pop up in the page.  After the user makes the changes with the “save” button, the user can save his/her profile and return back to the main page. 
+The profile page shows the user’s account details. The user can access to his/her questionnaire page to change their preferences by clicking the related button from this page.  Also, the user can change his/her password from this page by clicking the related button.  
 
 ### 3-2-8-	Recommendations Page
 Recommendations based on the preferences made by the user on the questionnaire page are shown to the user on this page. From this page, the user can view the music, books and/or movies recommended by the application. If the user asks for a new list of recommendations, he/she can go to the questionnaire page with the “change my recommendation” option, answer the questions again, and get the type and genres of recommendations  he/she want. 
 
 ### 3-2-9-	 Browser Page
-This page helps users to see all movies, books, and music in the database of the application that he/she prefers. The user needs to select the type of the movie, book, or music that he/she wants to see and after the page shows all types of the selection that the user makes. 
+This page helps users to see all movies, books, and music in the database of the application. They can select and see details of an item, or search an item using the search bar on this page, and get recommendations without changing their preferences.
+
+### 3-2-10- Details Page
+This page will open when the user clicks onto an item from the recommendations page or browser page. Detailed information related to the clicked item will be displayed on this page. Also, if the user has accessed this page over the recommendations page, the user will see a rating option where they will rate the recommendation if it meets their preferences. 
+
+### 3-2-11- Administration Page
+This page will only be available for the admin, as well as the admin will have only this page. The admin will see and monitor the recommendation ratings from this page. Also, the page will contain options which helps admin to make operations over the recommendation system.
+
 
 ## 3-3-	Performance Requirement
 In order to accomplish user satisfaction, the pages of the system needs to be changed smoothly. If the necessary information is provided; sign up, login, logout, and listing recommendations operations will take no more than 5 seconds. Stable internet connection should be established. The minimum requirements for the system to run smoothly is:
@@ -180,7 +125,7 @@ In order to accomplish user satisfaction, the pages of the system needs to be ch
 GUI will be designed to make users comfortable and familiar with the mobile and web application. Applications will be simple and comprehensible so that people from different groups of ages can use the applications.  
 
 ### 3-4-2-	Adaptability
-Since the system consists of one user type, there is no challenge with the adaptability.
+The user interfaces for two different user types, which are user and admin, will be different from each other. 
 
 ### 3-4-3-	Maintainability
 Having regard to the received feedback, new features and improvements can be implemented to the project. 
