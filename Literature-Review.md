@@ -1,22 +1,3 @@
-[ABSTRACT](#abstract)
-
-[1- INTRODUCTION](#1--introduction)
-
-[2- MAIN FINDINGS](#2--main-findings)
-
-> [2-1 Recommender Systems](#2-1-recommender-systems)
-
-> [2-2 Web Development](#2-2-web-development)
-
-> [2-3 Mobile Development](#2-3-mobile-development)
-
-> [2-4 Deep Learning](#2-4-deep-learning) 
-
-[3- DECISION](#3--decision)
-
-[4- CONCLUSION](#4--conclusion)
-
-[REFERENCES](#references)
 
 # ABSTRACT
 Several modern recommender systems are developed to help users to devote more time to themselves by proposing relevant suggestions in the requested context. This project is designed with the aim of improving present recommender systems, by bringing multiple recommender systems which focus on different areas together in one platform. Conducting a literature review provides an opportunity to learn how to design an innovative system and understand the challenges along the way. This literature review aims to find the best methodologies to create a well-functioning recommendation platform for music, books and movies. Hence, the previous works regarding this field are reviewed. The findings of this literature review, the decisions made upon this research and the challenges might be faced further in the development stages are acknowledged and presented in this report.
