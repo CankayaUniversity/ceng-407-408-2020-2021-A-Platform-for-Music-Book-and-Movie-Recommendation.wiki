@@ -94,7 +94,7 @@ The forgot password page, which is accessed over clicking the link displayed whe
 In this page, there are three text areas that the user needs to fill. The first area is for the user to type old password s/he has. The second area is for the user to type the new password he/she sets. The third area is for the user to re-enter the new password specified by the user for confirmation. After changing the password, the user can activate his/her account with the new password.  
 
 ### 3-2-6-	Questionnaire Page
-This page is where  the user’s preferences are gotten. First, the user must select AT LEAST one of the songs, movie or book genres. Then the user will choose which style of the selected genre they want to get recommendations for. After, the system will direct to the recommendations page to show the list of recommendations.  
+This page is where  the user’s preferences are gotten. The user rates the randomly recommended music,books and movies.
 
 
 ### 3-2-7-	Profile Page
