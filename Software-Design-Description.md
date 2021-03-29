@@ -44,7 +44,7 @@ Figure 2: The class Diagram For Admin
 ##2.4 Architecture Design of QuiRec System
 
 The QuiRec platform will serve up to users and admins. The main purpose of the system is to recommend their favorite genre of movie, books and music to users. The admin will use the system for monitoring the effectiveness of the recommendation model and making necessary updates on the database and recommendation model. 
-Users can register and login to the system; select or change genre preferences, receive recommendations, see recommendations in detail and rate the recommendations from 1 to 5 (1->Not related, 5-> Highly related compared to user preferences), which will be used for measuring the recommendation performance, change password information in the system, and logout from the system. Using the system, users can also see all movies, books and music which the system has, and perform a search operation without changing their preferences.  
+Users can register and login to the system; select or change preferences, receive recommendations, see recommendations in detail and rate the recommendations from 1 to 5 (1->Not related, 5-> Highly related compared to user preferences), which will be used for measuring the recommendation performance, change password information in the system, and logout from the system. Using the system, users can also see all movies, books and music which the system has, and perform a search operation without changing their preferences.  
 The system is responsible for making recommendations according to user preferences.
 
 ![3](https://user-images.githubusercontent.com/63639460/103136174-205be500-46cf-11eb-860a-576b62ccf430.png)
@@ -121,7 +121,7 @@ Figure 11: Change Password Page of QuiRec
 
 ###Questionnaire Page:
 
-This page contains 3 parts with checkboxes and genres. User will check the related boxes to specify his/her preferences. When s/he clicks the ‘Submit My Preferences’ button, database will be updated and the necessary changes will be saved. User will be directed to Recommendations Page.
+This page contains 3 parts with checkboxes. User will check the related boxes to specify his/her preferences. When s/he clicks the ‘Submit My Preferences’ button, database will be updated and the necessary changes will be saved. User will be directed to Recommendations Page.
 
 ![12](https://user-images.githubusercontent.com/63639460/103136392-0b805100-46d1-11eb-8aba-f0584fd587d1.png)
 
