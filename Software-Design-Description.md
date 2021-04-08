@@ -23,12 +23,6 @@ Web application of the QuiRec project will be developed:
 ●	using the HTML, CSS, JavaScript programming language and the Vue.JS and Vuetify JS frameworks in the frontend part; 
 
 ●	using the Python programming language and TensorFlow machine learning platform for recommendation models and functions.  
-Mobile application of the Quirec project will be developed:
-
-●	using the same recommendation models and functions with the web application;
-
-●	using the Kotlin for Android development.
-
 
 ## 2.3 Class diagram
 
@@ -77,7 +71,7 @@ Figure 6: Activity Diagram of Admin
 
 #CHAPTER 3: USE CASE REALIZATION
 ##3.1. UI Design Descriptions
-The QuiRec project has eleven (11) different pages which are exemplified with UI screenshots and explained below. Both the web application and mobile application of the project will carry the same UI designs and descriptions. This part of the document contains only the screenshots designed for web application, but the mobile application will be developed with the same design, just by converting the designs applicable for a mobile device. Explanations of the designs will be the same for both the web and mobile applications. 
+The QuiRec project has eleven (11) different pages which are exemplified with UI screenshots and explained below. This part of the document contains the screenshots designs and explanations for web application.
 
 ###Main Page: 
 The application meets the user on this page. In this page, the main description of the platform is displayed to the user, and with “login” and “sign up” buttons, the user is directed to a related page.
