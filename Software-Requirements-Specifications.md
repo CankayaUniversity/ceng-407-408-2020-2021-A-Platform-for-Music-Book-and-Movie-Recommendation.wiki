@@ -21,7 +21,7 @@ The documentation consists of 3 chapters. The first chapter is for the introduct
 
 # 2- OVERALL DESCRIPTION
 ## 2-1- Product Perspective
-QuiRec is a recommendation platform which will be developed both as a web application and a mobile application for Android Operating System (OS). With this platform, users can receive personalized recommendations upon the books, music, and movies without using three different platforms to receive recommendations on three different items. (Varolgüneş, Sarı, İpek, & Serimer, 2020)
+QuiRec is a recommendation platform which will be developed as a web application. With this platform, users can receive personalized recommendations upon the books, music, and movies without using three different platforms to receive recommendations on three different items. (Varolgüneş, Sarı, İpek, & Serimer, 2020)
 
 
 ### 2-1-1- Development Methodology
@@ -43,14 +43,12 @@ The waterfall development model has been chosen as the development methodology o
 ## 2-2- User Characteristic
 ### 2-2-1- Users
 * Users must have a browser on a personal computer (PC) or another smart device which has a browser to use the QuiRec platform as a web application.
-* Users must have a smart device which has an Android OS having version over 8 to use the QuiRec platform as a mobile application.
 * Users must have access to the internet and must have any other devices required to use applications.
-* Users must know how to use a web browser and/or mobile applications.
+* Users must know how to use a web browser.
 ### 2-2-2- Admin
-The admin must have a browser on a personal computer (PC) or another smart device which has a browser to use the QuiRec platform as a web application.
-The admin must have a smart device which has an Android OS having version over 8 to use the QuiRec platform as a mobile application.
-The admin must have access to the internet and must have any other devices required to use applications.
-The admin must know how to use a web browser and/or mobile applications.
+* The admin must have a browser on a personal computer (PC) or another smart device which has a browser to use the QuiRec platform as a web application.
+* The admin must have access to the internet and must have any other devices required to use applications.
+* The admin must know how to use a web browser.
 
 
 # 3- REQUIREMENTS SPECIFICATION
@@ -64,14 +62,13 @@ For the first stage, the server will have a large hard disk enough to hold 5000 
 
 **Client Side**
 Any personal computer which supports any type of browser would be acceptable to use QuiRec as a web application. 
-Any smart device which supports any type of browser or supports mobile applications would be acceptable to use QuiRec as a mobile application.
 ### 3-1-3- Software Interfaces
 **Server Side**
 For the first stage, the database is designed enough to keep records of 5000 users, and up to 10000 music, book and movie records. It can be increased later if necessary. Any other software interface is inessential. 
 
 **Client Side**
 The web application developed will be accessible over any browsers that run on any OS, supporting at least HTML version 5 and having Java enabled.
-The mobile application developed will be accessible over any browsers that run on Android OS, supporting at least HTML version 5 and having Java enabled. It also will be accessible on the application store supporting Android version 8 and higher.
+
 ### 3-1-4- Communication Interfaces
 The default communication protocol for data transmission between server and the client is Transmission Control Protocol/ Internet Protocol (TCP/IP). At the upper-level HyperText Transfer Protocol (HTTP, default port=80) will be used for communication between the web server and client.
 
@@ -122,7 +119,7 @@ In order to accomplish user satisfaction, the pages of the system needs to be ch
 
 ## 3-4-	Software System Attributes
 ### 3-4-1-	Usability
-GUI will be designed to make users comfortable and familiar with the mobile and web application. Applications will be simple and comprehensible so that people from different groups of ages can use the applications.  
+GUI will be designed to make users comfortable and familiar with the web application. Application will be simple and comprehensible so that people from different groups of ages can use the application.  
 
 ### 3-4-2-	Adaptability
 The user interfaces for two different user types, which are user and admin, will be different from each other. 
@@ -131,7 +128,7 @@ The user interfaces for two different user types, which are user and admin, will
 Having regard to the received feedback, new features and improvements can be implemented to the project. 
 
 ### 3-4-4-	Portability
-The web application of the project will run properly on all web browsers. The mobile application of the project will run on Android versions 8 and higher.
+The web application of the project will run properly on all web browsers. 
 
 ### 3-4-5-	Performance
 The recommendation system should not be working unless the user filled out the questionnaire to get recommendations. 
