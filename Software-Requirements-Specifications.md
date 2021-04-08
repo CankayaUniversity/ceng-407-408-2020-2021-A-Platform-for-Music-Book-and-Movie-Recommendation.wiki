@@ -87,7 +87,7 @@ The user on the login page is directed to the recommendations page by activating
 In this page, the user can register by filling the required information which are email address, username, and password. After filling in the required information, the user can continue and register to the application.
 
 ### 3-2-4-      Forgot Password Page
-The forgot password page, which is accessed over clicking the link displayed when the user clicked to the “forgot password” button on the login page, allows the user to change his/her password. The user will be directed to this page using the link sent by the system to the user’s mail address. The user has to fill the new password field to reset his/her password.
+The forgot password page, which is accessed over clicking the link displayed when the user clicked to the “forgot password” button on the login page, allows the user to change his/her password. The user will be directed to this page using the link sent by the system to the user’s mail address. The user has to fill the email and the new password fields to reset his/her password.
 
 
 ### 3-2-5-	Change Password Page
