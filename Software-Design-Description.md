@@ -105,7 +105,7 @@ Figure 9: Login Page of QuiRec
 
 ###Forgot Password Page:
 
-When the user clicks to the “forgot password” button on the login page, a pop-up text area will be displayed on the screen. The user will enter his/her email address in this page, and will click the “reset your password” button. And the system automatically sends an email to the user. By clicking on the link sent on the email, the user will be directed to the forgot password page.  In this page, the user will change his/her password by entering a new password two times, and save by clicking the save button.
+When the user clicks to the “forgot password” button on the login page, a pop-up text area will be displayed on the screen. The user will enter his/her email address in this page, and will click the “reset your password” button. And the system automatically sends an email to the user. By clicking on the link sent on the email, the user will be directed to the forgot password page.  In this page, the user will change his/her password by entering his/her e-mail and a new password two times, and save by clicking the save button.
 
 ![10](https://user-images.githubusercontent.com/63639460/103136367-cb20d300-46d0-11eb-8593-2be0e969c97b.png)
 
