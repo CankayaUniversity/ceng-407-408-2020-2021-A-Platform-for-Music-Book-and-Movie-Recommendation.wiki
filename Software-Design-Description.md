@@ -47,9 +47,9 @@ figure 3: The Use Case of User and System
 
 Table 1: The Position Action of User
 
-//to be updated
+![Ekran Resmi 2021-04-12 14 07 01](https://user-images.githubusercontent.com/63639460/114385263-77ab9580-9b98-11eb-9f94-e712f925e7ef.png)
 
-Initially, the admin will be registered to the system automatically by the system developer. The admin will login to the system, monitor the performance of the model, update the database and retrain the recommendation when it is required, and logout from the system.
+Initially, the admin will be registered to the system automatically by the system developer. The admin will login to the system, monitor the performance of the model, update the database and retrain the recommendation when it is required, and log out from the system.
 
 ![4](https://user-images.githubusercontent.com/63639460/103136222-7892e700-46cf-11eb-9041-b8855cacb4e3.png)
 
@@ -57,7 +57,8 @@ Figure 4: The Use Case of Admin and System
 
 Table 2: The position-Action of Admin
 
-//TBU
+![Ekran Resmi 2021-04-12 14 07 07](https://user-images.githubusercontent.com/63639460/114385336-9578fa80-9b98-11eb-8b62-cbb9efbf78a3.png)
+
 
 ##2.5 Activity diagram
 
@@ -71,7 +72,7 @@ Figure 6: Activity Diagram of Admin
 
 #CHAPTER 3: USE CASE REALIZATION
 ##3.1. UI Design Descriptions
-The QuiRec project has eleven (11) different pages which are exemplified with UI screenshots and explained below. This part of the document contains the screenshots designs and explanations for web application.
+The QuiRec project has eleven (11) different pages which are exemplified with UI screenshots and explained below. This part of the document contains the screenshots designs and explanations for a web application.
 
 ###Main Page: 
 The application meets the user on this page. In this page, the main description of the platform is displayed to the user, and with “login” and “sign up” buttons, the user is directed to a related page.
@@ -82,7 +83,7 @@ Figure 7: Main Page of QuiRec
 
 ###Registration Page:
 
-It is required for users to register to the system to use it. If they are not already registered, they will register to the system by providing necessary information displayed on the screen, which are “username”, “email address”, “password”, and “password(again)”. If the user is already registered, they will easily switch to the login page by clicking the “login” button. 
+It is required for users to register to the system to use it. If they are not already registered, they will register to the system by providing the necessary information displayed on the screen, which is “username”, “email address”, “password”, and “password(again)”. If the user is already registered, they will easily switch to the login page by clicking the “login” button. 
 
 ![8](https://user-images.githubusercontent.com/63639460/103136306-4f268b00-46d0-11eb-9f3e-b83ea85b6f60.png)
 
