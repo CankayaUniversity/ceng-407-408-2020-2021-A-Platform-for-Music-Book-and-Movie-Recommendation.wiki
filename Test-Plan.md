@@ -1,6 +1,8 @@
 # 1. INTRODUCTION
 ## 1.1 Version Control
 
+![version](https://user-images.githubusercontent.com/48836119/115036164-ec9f0800-9ed5-11eb-8167-f4aafd30b551.png)
+
 ## 1.2	Overview	
 With this test plan the recommendation platform called QuiRec will be tested. Tests will be applied to the web application features. Functional, performance and security requirements of the system will be tested with this test plan.
 
@@ -43,16 +45,7 @@ The admin should be able to login into the system. The page opened after login o
 ### 6.1.2.2 User (LG.UW)
 The users should be able to login into the system. The page opened after login operation should be related to the User Features.
 ### 6.1.2 Test Cases	
-
-TC ID	        Requirements	Priority	Scenario Description
-LG.AW.01	3.2.2	        H               Enter existing ‘admin’ user id in the database and valid password.
-LG.AW.02	3.2.2	        H	        Enter existing ‘admin’ user id in the database and invalid password.
-LG.AW.03	3.2.2	        H	        Enter non-existing ‘admin’ user id in the database and valid password.
-LG.AW.04	3.2.2	        H	        Enter non-existing ‘admin’ user id in the database and invalid password.
-LG.UW.01	3.2.2	        H	        Enter existing ‘user’ user id in the database and valid password.
-LG.UW.02	3.2.2	        H	        Enter existing ‘user’ user id in the database and invalid password.
-LG.UW.03	3.2.2	        H	        Enter non-existing ‘user’ user id in the database and valid password.
-LG.UW.04	3.2.2	        H	        Enter non-existing ‘user’ user id in the database and invalid password.
+![login](https://user-images.githubusercontent.com/48836119/115036705-6afbaa00-9ed6-11eb-838c-5ca175dbddcb.png)
 
 ## 6.2	Register (RG)	
 ### 6.2.1 Sub features to be tested:	
@@ -60,18 +53,7 @@ LG.UW.04	3.2.2	        H	        Enter non-existing ‘user’ user id in the da
 The users should be able to register to the system.
 
 ### 6.2.2 Test Cases	
-TC ID	Requirements	Priority Scenario Description
-RG.UW.01	3.2.3	H	Enter non-existing username and non-existing email information in the database with valid password information.
-RG.UW.02	3.2.3	H	Enter non-existing username and non-existing email information in the database with invalid password information.
-RG.UW.03	3.2.3	H	Enter non-existing username and existing email information in the database with valid password information.
-RG.UW.04	3.2.3	H	Enter non-existing username and existing email information in the database with invalid password information.
-RG.UW.05	3.2.3	H	Enter existing username and non-existing email information in the database with valid password information.
-RG.UW.06	3.2.3	H	Enter existing username and non-existing email information in the database with invalid password information.
-RG.UW.07	3.2.3	H	Enter existing username and existing email information in the database with valid password information.
-RG.UW.08	3.2.3	H	Enter existing username and existing email information in the database with invalid password information.
-RG.UW.09	3.2.3	H	Enter username and/or email input field empty.
-RG.UW.10	3.2.3	H	Enter special username booked for admin with remaining fields are acceptable.
-RG.UW.11	3.2.3	H	Enter special email booked for admin with remaining fields are acceptable.
+![register](https://user-images.githubusercontent.com/48836119/115036696-69ca7d00-9ed6-11eb-830b-0474ec6a5570.png)
 
 ## 6.3	Questionnaire (QA)
 ### 6.3.1 Sub features to be tested
@@ -79,10 +61,7 @@ RG.UW.11	3.2.3	H	Enter special email booked for admin with remaining fields are 
 The users should be able to fill and submit the questionnaire.
 
 ### 6.3.2 Test Cases	
-TC ID	Requirements	Priority Scenario Description
-QA.UW.01	3.2.6	H	 Submit a full questionnaire.
-QA.UW.02	3.2.6	H	 Submit an totally empty questionnaire.
-QA.UW.03	3.2.6	H	 Submit the questionnaire with one or more empty answers.
+![quest](https://user-images.githubusercontent.com/48836119/115036708-6b944080-9ed6-11eb-850b-742056c70325.png)
 
 ## 6.4	Change Password (CP)
 ### 6.4.1 Sub features to be tested	
@@ -90,11 +69,7 @@ QA.UW.03	3.2.6	H	 Submit the questionnaire with one or more empty answers.
 The users should be able to change their password by entering their old password and new password twice in order to change their password.
 
 ### 6.4.2 Test Cases	
-TC ID	Requirements	Priority Scenario Description
-CP.UW.01	3.2.5	H	 Change password with the correct old password and acceptable new password.
-CP.UW.02	3.2.5	H	 Change password with the incorrect old password and acceptable new password.
-CP.UW.03	3.2.5	H	 Change password with correct old password and unacceptable new password.
-CP.UW.04	3.2.5	H	 Change password with incorrect old password and unacceptable new password.
+![chagepwd](https://user-images.githubusercontent.com/48836119/115036700-6a631380-9ed6-11eb-83d1-d4deff2e2a84.png)
 
 ## 6.5	Forgot Password (FP)
 ### 6.5.1 Sub features to be tested	
@@ -102,10 +77,7 @@ CP.UW.04	3.2.5	H	 Change password with incorrect old password and unacceptable n
 The users should be able to change their passwords they forgot by entering their email to get a recovery link to reset their old passwords on browser environment.
 
 ### 6.5.2 Test Cases	
-TC ID	Requirements	Priority Scenario Description
-FP.UW.01	3.2.4	H	 Enter email information with existing email in the database.
-FP.UW.02	3.2.4	H	 Enter email information with non-existing email in the database.
-FP.UW.03	3.2.4	H	 Enter email information with invalid email address. 
+![forgotpwd](https://user-images.githubusercontent.com/48836119/115036703-6afbaa00-9ed6-11eb-9997-fb227302cea1.png)
 
 ## 6.6	Browser (BS)
 ### 6.6.1 Sub features to be tested	
@@ -113,14 +85,7 @@ FP.UW.03	3.2.4	H	 Enter email information with invalid email address.
 The users should be able to search a movie, music, or book from the browser page.
 
 ### 6.6.2 Test Cases	
-TC ID	Requirements	Priority Scenario Description
-BS.UW.01	3.2.9	M	 Search with item name of existing item in the database.
-BS.UW.02	3.2.9	M	 Search with item category of existing category in the database.
-BS.UW.03	3.2.9	M	 Search with item genre of existing genre in the database.
-BS.UW.04	3.2.9	L	 Search with item name of non-existing item in the database.
-BS.UW.05	3.2.9	L	 Search with item category of non-existing category in the database.
-BS.UW.06	3.2.9	L	 Search with item genre of non-existing genre in the database.
-BS.UW.07	3.2.9	M	 Empty search
+![browser](https://user-images.githubusercontent.com/48836119/115037001-b1510900-9ed6-11eb-826e-ac69b7050803.png)
 
 ## 6.7 Rating (RA)
 ### 6.7.1 Sub features to be tested	
@@ -128,10 +93,7 @@ BS.UW.07	3.2.9	M	 Empty search
 The users should be able to vote from 1 to 5 stars from the details page.
 
 ### 6.7.2 Test Cases	
-TC ID	Requirements	Priority Scenario Description
-RA.UW.01	3.2.10	M	 Rate the recommended item by selecting a decimal number from 1 to 5.
-RA.UW.02	3.2.10	M	 Rate the recommended item by selecting an integer number from 1 to 5.
-RA.UW.03	3.2.10	M	 Leave the rating area empty.
+![rating](https://user-images.githubusercontent.com/48836119/115036995-b0b87280-9ed6-11eb-8975-28830cb70782.png)
 
 ## 6.8 Buttons (BT)
 ### 6.8.1 sub features to be tested
@@ -143,12 +105,8 @@ Whenever the “logout” button is pressed the profile page should be shown.
 Whenever the “database update” button is pressed by the admin, required action in order to update database should be taken.
 ### 6.8.1.4 Model Retrain Update Button (BT.AW)
 Whenever the “model retrain” button is pressed by the admin, required action in order to retrain the recommender system should be taken.
-
-TC ID	Requirements	Priority Scenario Description
-BT.UW.01	3.2.7	M	 Profile button is pressed. 
-BT.UW.02	3.2.7	M	 Logout button is pressed.
-BT.AW.01	3.2.11	H	 Database update button is pressed.
-BT.AW.02	3.2.11	H	 Model retrain button is presses.
+### 6.8.2 Test Cases
+![buttons](https://user-images.githubusercontent.com/48836119/115037002-b1e99f80-9ed6-11eb-9055-bac87e86191e.png)
 
 # 7.	Detailed Test Cases
 
