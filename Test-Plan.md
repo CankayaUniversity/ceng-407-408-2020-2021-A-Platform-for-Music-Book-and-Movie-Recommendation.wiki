@@ -110,5 +110,5 @@ Whenever the “model retrain” button is pressed by the admin, required action
 
 # 7.	Detailed Test Cases
 
-
+[Click here to see detailed test cases]([DetailedTestCases_Group07.pdf](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/files/6325830/DetailedTestCases_Group07.pdf))
 
