@@ -109,6 +109,5 @@ Whenever the “model retrain” button is pressed by the admin, required action
 ![buttons](https://user-images.githubusercontent.com/48836119/115037002-b1e99f80-9ed6-11eb-9055-bac87e86191e.png)
 
 # 7.	Detailed Test Cases
-
-[Click here to see detailed test cases]([DetailedTestCases_Group07.pdf](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/files/6325830/DetailedTestCases_Group07.pdf))
+[DetailedTestCases_Group07.pdf](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/files/6325830/DetailedTestCases_Group07.pdf)
 
