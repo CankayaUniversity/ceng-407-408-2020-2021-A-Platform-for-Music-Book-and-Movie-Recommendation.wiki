@@ -1,4 +1,5 @@
-Prequisites: -Install IntelliJ Idea, PyCharm
+## Prequisites:
+ -Install IntelliJ Idea, PyCharm
 https://www.jetbrains.com/idea/download/#section=windows
  https://www.jetbrains.com/pycharm/
 1)	Install the zip/tar.gz source from the link: 
