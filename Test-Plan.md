@@ -120,5 +120,5 @@ The tests are completed between the 25th of May and the 28th of May. Total of 90
 ![Ekran Resmi 2021-05-27 23 09 28](https://user-images.githubusercontent.com/63639460/119890667-ca6ec000-bf40-11eb-9834-f83d30e8ed86.png)
 
 ![Ekran Resmi 2021-05-27 23 09 15](https://user-images.githubusercontent.com/63639460/119890672-cb075680-bf40-11eb-9bfd-b1eb5b97ccdc.png)
- ###Summary of Test Cases
+### Summary of Test Cases
 ![Ekran Resmi 2021-05-27 23 07 52](https://user-images.githubusercontent.com/63639460/119890668-ca6ec000-bf40-11eb-8cde-f8ca136f4f6d.png)
