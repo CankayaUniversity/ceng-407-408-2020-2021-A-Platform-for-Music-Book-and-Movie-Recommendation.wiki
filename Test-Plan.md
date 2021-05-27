@@ -113,9 +113,10 @@ Whenever the “model retrain” button is pressed by the admin, required action
 
 #8. Test Results
 The tests are completed between the 25th of May and the 28th of May. Total of 90 test is conducted and all test cases have passed the test. The Test process is done continuously. After an error occurred in the testing process tester go back to the code and fixed the issue and re-done the test. This ensured us to have a %100 success rate in our tests. In the following tables you can observe the individual test cases and finally the summary of the tests.
+![Ekran Resmi 2021-05-27 23 09 05](https://user-images.githubusercontent.com/63639460/119890674-cb9fed00-bf40-11eb-9cf7-1e0061b04d7a.png)
 ![Ekran Resmi 2021-05-27 23 10 20](https://user-images.githubusercontent.com/63639460/119890658-c773cf80-bf40-11eb-9ed7-5834b2461b2b.png)
 ![Ekran Resmi 2021-05-27 23 09 44](https://user-images.githubusercontent.com/63639460/119890663-c93d9300-bf40-11eb-9498-e4f5e6c1c0b6.png)
 ![Ekran Resmi 2021-05-27 23 09 28](https://user-images.githubusercontent.com/63639460/119890667-ca6ec000-bf40-11eb-9834-f83d30e8ed86.png)
 ![Ekran Resmi 2021-05-27 23 07 52](https://user-images.githubusercontent.com/63639460/119890668-ca6ec000-bf40-11eb-8cde-f8ca136f4f6d.png)
 ![Ekran Resmi 2021-05-27 23 09 15](https://user-images.githubusercontent.com/63639460/119890672-cb075680-bf40-11eb-9bfd-b1eb5b97ccdc.png)
-![Ekran Resmi 2021-05-27 23 09 05](https://user-images.githubusercontent.com/63639460/119890674-cb9fed00-bf40-11eb-9cf7-1e0061b04d7a.png)
+
