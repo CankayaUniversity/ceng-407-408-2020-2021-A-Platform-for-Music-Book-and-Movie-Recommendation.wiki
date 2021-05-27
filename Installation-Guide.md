@@ -32,9 +32,13 @@ https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music
 
 •	After successful npm install, execute “npm run serve” command on the terminal inside the idea 
 
-•	If you see the “ App running at:
+•	If you see the 
+
+“ App running at:
   - Local:   http://localhost:8080/
   - Network: http://192.168.0.102:8080/”
+
+
 messages on the console, the frontend has compiled and started running successfully.
 
 ## Backend installation guide
