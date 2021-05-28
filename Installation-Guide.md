@@ -1,28 +1,27 @@
-## Prequisites:
- -Install IntelliJ Idea, PyCharm
-https://www.jetbrains.com/idea/download/#section=windows
- https://www.jetbrains.com/pycharm/
+## Prerequisites:
+ -Install [IntelliJ Idea](https://www.jetbrains.com/idea/download/#section=windows), [PyCharm](https://www.jetbrains.com/pycharm/)
+
 1)	Install the zip/tar.gz source from the link: 
 https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/tags
 2)	Extract the source code
 
  ## Recommender server installation guide
-•	Install Python 3.8+
+•	Install [Python 3.8+](https://www.python.org/downloads/)
 
 •	Open the PyCharm coding environment
 
 •	Open the “Recommender Server” folder in the PyCharm
 
-•	File -> Settings -> Project: Recommender Server -> Python Interpreter select 3.8
+•	File -> Settings -> Project: Recommender Server -> Python Interpreter: select 3.8
 
-•	Add Configurations ->Add new run configuration -> select python, then select script path “Server.py” inside the “Recommender Server” folder -> apply -> ok
+•	Add Configurations -> Add new run configuration -> select python, then select script path “Server.py” inside the “Recommender Server” folder -> apply -> ok
 
 •	Select run or debug option
 
 •	If you see the “Server started http://localhost:5000” message on the console, the recommender server has compiled and started running successfully.
 
 ## Frontend installation guide
-•	Install npm
+•	Install [npm](https://nodejs.org/en/download/)
 
 •	Open the IntelliJ coding environment
 
