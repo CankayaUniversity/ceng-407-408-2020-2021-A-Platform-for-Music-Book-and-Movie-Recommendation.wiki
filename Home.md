@@ -29,7 +29,7 @@ The aim of our project is to combine recommendation platforms for music, books a
 
 [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/wiki/Test-Plan)
 
-[Project Report (CENG408)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/raw/release/FinalReport_Group07.pdf)
+[Project Report (CENG408)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/raw/release/Documents/FinalReport_Group07.pdf)
 
 ***
 
