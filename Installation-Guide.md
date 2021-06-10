@@ -2,7 +2,7 @@
  -Install [IntelliJ Idea](https://www.jetbrains.com/idea/download/#section=windows), [PyCharm](https://www.jetbrains.com/pycharm/)
 
 1)	Install the zip/tar.gz source from the link: 
-https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/tags
+https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/releases/tag/v1.1
 2)	Extract the source code
 
  ## Recommender server installation guide
