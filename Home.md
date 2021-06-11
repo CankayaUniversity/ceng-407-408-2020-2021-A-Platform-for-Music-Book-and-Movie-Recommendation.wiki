@@ -27,11 +27,11 @@ The aim of our project is to combine recommendation platforms for music, books a
 
 [Project Presentation (CENG407)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/raw/main/ProjectPresentation_Group07.pptx)
 
-[Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/wiki/Test-Plan)
+[Test Plan & Results](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/wiki/Test-Plan)
 
 [Project Report (CENG408)](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-A-Platform-for-Music-Book-and-Movie-Recommendation/raw/release/Documents/FinalReport_Group07.pdf)
 
-[Demo of QuiRec](https://youtu.be/QzFlqD4n9DM)
+[Demo video of QuiRec](https://youtu.be/QzFlqD4n9DM)
 
 ***
 
